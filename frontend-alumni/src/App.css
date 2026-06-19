@@ -73,3 +73,41 @@
     transform: translateY(0);
   }
 }
+.project-footer {
+  background-color: #f8f9fa; 
+  color: #6c757d; 
+  padding: 20px 20px;
+  text-align: center;
+  font-size: 14px;
+  border-top: 1px solid #e9ecef;
+  width: 100%;
+}
+
+.copyright-section p {
+  margin: 4px 0;
+}
+
+.developers-section {
+  margin-top: 12px;
+  font-size: 13px;
+  border-top: 1px dashed #dee2e6;
+  padding-top: 8px;
+}
+
+.team-names {
+  font-weight: 600;
+  color: #1a73e8; /* لون أزرق برمجيات مميز للأسماء، يمكنك تغييره حسب رغبتك */
+}
+
+/* دعم الوضع الليلي ليتماشى مع الـ DarkModeProvider عندك */
+.dark-mode .project-footer {
+  background-color: #1a1a1a;
+  color: #b0b0b0;
+  border-top: 1px solid #333;
+}
+.dark-mode .developers-section {
+  border-top: 1px dashed #333;
+}
+.dark-mode .team-names {
+  color: #8ab4f8; /* لون أزرق فاتح يناسب الوضع الليلي */
+}
